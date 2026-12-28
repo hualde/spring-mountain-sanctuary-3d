@@ -1,0 +1,80 @@
+{
+  "property": {
+    "name": "Spring Mountain Sanctuary",
+    "subtitle": "Ravalli County, MT \u00b7 84\u00b1 Acres \u00b7 $4,750,000",
+    "address": "5600 Spring Mountain Rd, Florence, MT 59833",
+    "acres": 84.75,
+    "acresLabel": "84\u00b1 Acres",
+    "price": "$4,750,000",
+    "county": "Ravalli County, Montana",
+    "brokerage": "Western Ranch Brokers",
+    "brokerName": "Jim Toth",
+    "listingUrl": "https://westernranchbrokers.com/listings/spring-mountain-sanctuary/",
+    "elevationRangeFt": [
+      3470,
+      3653
+    ],
+    "bitterrootPeakFt": 9123,
+    "parcelsCount": 5,
+    "usfsDistanceMiles": 1.44
+  },
+  "origin": {
+    "lon": -114.10555,
+    "lat": 46.64548,
+    "mPerDegLon": 76557.64929134253,
+    "mPerDegLat": 111165.09142729934,
+    "baseElevationM": 1073.79
+  },
+  "inner": {
+    "minE": -1200.0,
+    "maxE": 1200.0,
+    "minN": -1200.0,
+    "maxN": 1200.0,
+    "nx": 513,
+    "nz": 513,
+    "step": 4.6875,
+    "minElevM": 1012.607,
+    "maxElevM": 1424.442
+  },
+  "outer": {
+    "minE": -9600.0,
+    "maxE": 4800.0,
+    "minN": -6000.0,
+    "maxN": 6000.0,
+    "nx": 385,
+    "nz": 321,
+    "step": 37.5,
+    "minElevM": 963.253,
+    "maxElevM": 2780.718,
+    "holeCol0": 224,
+    "holeCol1": 288,
+    "holeRow0": 128,
+    "holeRow1": 192
+  },
+  "chm": {
+    "size": 512,
+    "maxHeightM": 45.0
+  },
+  "stats": {
+    "treeCount": 16724,
+    "hydroSegments": 177,
+    "roadsCount": 307,
+    "buildingsCount": 15
+  },
+  "anchors": {
+    "tieChute": [
+      312.2,
+      -91.3
+    ],
+    "usfsBorder": [
+      -2307.6,
+      98.2
+    ]
+  },
+  "sources": [
+    "USGS 3DEP 1m LiDAR Bare-Earth DEM & Classified Point Cloud (LAZ)",
+    "Montana State Library NAIP 2025 (30cm) Aerial Orthoimagery",
+    "Montana State Library Cadastral GIS & Public Lands (USFS Bitterroot NF)",
+    "USGS / Montana NHD High-Resolution Hydrography & Road Centerlines"
+  ]
+}
